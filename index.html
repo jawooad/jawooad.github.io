@@ -1,0 +1,1396 @@
+<!doctype html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1A1D22">
+<meta name="color-scheme" content="light dark">
+<title>자우애드 최용철 대표 명함</title>
+<meta name="description" content="자우애드(JAWOOAD) 최용철 대표 모바일 명함 — 옥외·실내 종합 광고물 기획·디자인·제작·시공. 간판 · 채널 · 현수막 · 실내외 사인물.">
+<link rel="canonical" href="https://jawooad.github.io/">
+<!-- Open Graph: link preview card for KakaoTalk / SMS / messengers -->
+<meta property="og:title" content="자우애드 · 최용철 대표 모바일 명함">
+<meta property="og:description" content="간판·사인물 제작·시공 | 010-4556-7718 | 부산 연제구 연산동">
+<meta property="og:image" content="https://jawooad.github.io/images/card-back.jpg">
+<meta property="og:image:width" content="1000">
+<meta property="og:image:height" content="555">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jawooad.github.io/">
+<meta property="og:site_name" content="자우애드 JAWOOAD">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="자우애드 · 최용철 대표 모바일 명함">
+<meta name="twitter:description" content="간판·사인물 제작·시공 | 010-4556-7718 | 부산 연제구 연산동">
+<meta name="twitter:image" content="https://jawooad.github.io/images/card-back.jpg">
+<style>
+/*
+  자우애드 모바일 명함 — own-look 노트
+  이 페이지가 될 수 있었던 세 가지:
+    1) 매트 차콜 알루미늄 파사드 판넬에 오렌지 LED 채널 엣지가 켜진 간판판 (인쇄 명함 뒷면과 같은 재질·색)
+    2) 따뜻한 이형지 위에 흰 비닐 컷팅 글자를 올린 스티커 시트
+    3) 밤 거리, 불 켜진 매장 전면 파사드가 이어지는 풍경
+  고른 것: 1) 매트 차콜 간판판. 바탕은 따뜻한 종이 회색(#F1EFEA), 맨 위 히어로가 두꺼운 차콜 판넬이고
+  아랫단에 오렌지 LED 선이 번진다. 그 아래 정보는 판넬에 붙는 흰 라벨 시트처럼, 시공 사진은
+  도면 위에 얹힌 사진 타일처럼 종이 바탕 위에 놓인다.
+*/
+:root {
+  --ink: #1A1D22;
+  --ink-deep: #121417;
+  --orange: #E86F25;
+  --orange-bright: #FF8A3D;
+  --orange-text: #B04A12;
+  --paper: #F1EFEA;
+  --surface: #FFFFFF;
+  --surface-2: #F7F5F1;
+  --line: #E3DED5;
+  --text: #16181C;
+  --muted: #5B626C;
+  --ring: #E86F25;
+  --shadow: 0 18px 36px -26px rgba(18, 20, 23, .35);
+  --sans: Pretendard, "Pretendard Variable", system-ui, -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #0E1013;
+    --surface: #191C21;
+    --surface-2: #22262D;
+    --line: #2C313A;
+    --text: #F3F4F6;
+    --muted: #A9AFB9;
+    --orange-text: #FF9450;
+    --shadow: 0 18px 36px -26px rgba(0, 0, 0, .8);
+  }
+}
+* { box-sizing: border-box; }
+html {
+  background: var(--paper);
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+body {
+  margin: 0;
+  padding: 12px 12px calc(22px + env(safe-area-inset-bottom));
+  background: var(--paper);
+  color: var(--text);
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.5;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+  font-variant-numeric: tabular-nums;
+}
+body.lb-open { overflow: hidden; }
+a { color: inherit; }
+button { font: inherit; color: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+:focus-visible { outline: 3px solid var(--ring); outline-offset: 2px; border-radius: 8px; }
+img { max-width: 100%; }
+
+/* ---------- Page grid ---------- */
+.page {
+  max-width: 1120px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 14px;
+}
+.col {
+  display: grid;
+  gap: 14px;
+  min-width: 0;
+  align-content: start;
+}
+@media (min-width: 920px) {
+  body { padding: 28px 28px 36px; }
+  .page { grid-template-columns: minmax(0, 400px) minmax(0, 1fr); gap: 26px 30px; align-items: start; }
+  .col { gap: 16px; }
+}
+
+/* ---------- Hero: matte charcoal sign panel with an orange LED edge ---------- */
+.hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border-radius: 28px;
+  padding: 24px 22px 34px;
+  color: #FFFFFF;
+  background:
+    radial-gradient(120% 90% at 100% 0%, rgba(232, 111, 37, .28) 0%, rgba(232, 111, 37, 0) 54%),
+    radial-gradient(90% 70% at 0% 100%, rgba(255, 255, 255, .07) 0%, rgba(255, 255, 255, 0) 60%),
+    linear-gradient(180deg, #24282F 0%, #1A1D22 46%, #121417 100%);
+  border: 1px solid rgba(255, 255, 255, .09);
+  box-shadow: 0 34px 60px -34px rgba(18, 20, 23, .65), inset 0 1px 0 rgba(255, 255, 255, .07);
+}
+/* sign-plan elevation grid, fading away toward the bottom */
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, .055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, .055) 1px, transparent 1px);
+  background-size: 34px 34px;
+  -webkit-mask-image: linear-gradient(180deg, rgba(0, 0, 0, .9) 0%, rgba(0, 0, 0, 0) 68%);
+  mask-image: linear-gradient(180deg, rgba(0, 0, 0, .9) 0%, rgba(0, 0, 0, 0) 68%);
+  pointer-events: none;
+}
+/* the orange LED edge along the bottom of the panel */
+.hero::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #B04A12 0%, #E86F25 28%, #FFA05A 52%, #E86F25 78%, #B04A12 100%);
+  box-shadow: 0 0 22px 3px rgba(232, 111, 37, .62);
+  pointer-events: none;
+}
+@media (min-width: 920px) {
+  .hero { padding: 28px 26px 38px; border-radius: 30px; }
+}
+.hero-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px 12px;
+}
+.logo-plate {
+  display: inline-flex;
+  align-items: center;
+  background: #FFFFFF;
+  border-radius: 14px;
+  padding: 9px 13px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, .35);
+}
+.logo-plate img { display: block; height: 34px; width: auto; }
+.hero-biz { text-align: right; padding-top: 4px; }
+.hero-biz span {
+  display: block;
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: .06em;
+  color: rgba(255, 255, 255, .56);
+  line-height: 1.4;
+}
+.hero-biz strong {
+  display: block;
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: .04em;
+  color: rgba(255, 255, 255, .88);
+  line-height: 1.5;
+}
+.hero-id {
+  margin-top: 36px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 12px;
+}
+.hero-id .role {
+  margin: 0;
+  color: var(--orange-bright);
+  font-size: 17px;
+  font-weight: 800;
+  letter-spacing: .12em;
+}
+.hero-id h1 {
+  margin: 0;
+  font-size: clamp(42px, 12vw, 54px);
+  font-weight: 800;
+  letter-spacing: .1em;
+  line-height: 1.08;
+  color: #FFFFFF;
+}
+.hero-company {
+  margin: 12px 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 9px;
+}
+.hero-company .ko { font-size: 19px; font-weight: 700; letter-spacing: .05em; }
+.hero-company .sep { color: var(--orange-bright); font-weight: 800; }
+.hero-company .en {
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: .24em;
+  color: rgba(255, 255, 255, .74);
+}
+.hero-rule {
+  position: relative;
+  height: 1px;
+  margin: 22px 0 18px;
+  background: rgba(255, 255, 255, .16);
+}
+.hero-rule::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: -1px;
+  width: 46px;
+  height: 3px;
+  border-radius: 2px;
+  background: var(--orange);
+}
+.hero-tagline {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.55;
+  color: #FFFFFF;
+  text-wrap: balance;
+}
+.hero-sub {
+  margin: 7px 0 0;
+  font-size: 14px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, .66);
+  letter-spacing: .01em;
+}
+
+/* ---------- One-tap actions ---------- */
+.actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+@media (min-width: 560px) and (max-width: 919px) {
+  .actions { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+.act {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 14px;
+  min-height: 94px;
+  padding: 14px 15px 13px;
+  border-radius: 18px;
+  text-decoration: none;
+  transition: transform .12s ease-out, filter .12s ease-out;
+  cursor: pointer;
+}
+.act:active { transform: scale(.965); }
+@media (hover: hover) {
+  .act:hover { filter: brightness(1.08); }
+}
+.act .ico { width: 25px; height: 25px; display: block; }
+.act-txt { display: block; min-width: 0; width: 100%; }
+.act-txt strong {
+  display: block;
+  font-size: 16.5px;
+  font-weight: 700;
+  letter-spacing: -.01em;
+  line-height: 1.3;
+}
+.act-txt span {
+  display: block;
+  margin-top: 2px;
+  font-size: 12.5px;
+  font-weight: 500;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+.act--primary {
+  color: #22140A;
+  background: linear-gradient(180deg, #F27C33 0%, #E2661C 100%);
+  box-shadow: 0 16px 28px -16px rgba(232, 111, 37, .85), inset 0 1px 0 rgba(255, 255, 255, .28);
+}
+.act--primary .act-txt span { color: #2A1508; }
+.act--ink {
+  color: #FFFFFF;
+  background: linear-gradient(180deg, #252A32 0%, #171A1F 100%);
+  border: 1px solid rgba(255, 255, 255, .09);
+  box-shadow: 0 16px 28px -20px rgba(18, 20, 23, .7);
+}
+.act--ink .ico { color: #FF9A57; }
+.act--ink .act-txt span { color: #C6CBD3; }
+
+/* ---------- Panels on paper ---------- */
+.panel {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  padding: 18px 16px 16px;
+  box-shadow: var(--shadow);
+  min-width: 0;
+}
+.panel > h2,
+.panel-head h2 {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 800;
+  letter-spacing: .02em;
+  line-height: 1.4;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.head-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--orange);
+  box-shadow: 0 0 0 4px rgba(232, 111, 37, .14);
+  flex: 0 0 8px;
+}
+
+/* Contact rows */
+.rows { list-style: none; margin: 10px 0 0; padding: 0; }
+.row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 0;
+  border-top: 1px solid var(--line);
+}
+.row .k {
+  flex: 0 0 24px;
+  font-size: 13px;
+  font-weight: 800;
+  color: var(--orange-text);
+  letter-spacing: .02em;
+}
+.row-main { flex: 1 1 auto; min-width: 0; }
+.row .lbl {
+  display: block;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--muted);
+  line-height: 1.35;
+}
+.row .val {
+  display: block;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text);
+  text-decoration: none;
+  line-height: 1.45;
+  letter-spacing: .01em;
+  overflow-wrap: anywhere;
+}
+.row .val--addr { font-size: 15px; line-height: 1.5; }
+a.val:active { color: var(--orange-text); }
+@media (hover: hover) {
+  a.val:hover { color: var(--orange-text); }
+}
+.copy-btn {
+  flex: 0 0 auto;
+  min-height: 44px;
+  min-width: 48px;
+  padding: 0 10px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: var(--surface-2);
+  color: var(--muted);
+  font-size: 12.5px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform .1s ease-out, background-color .12s ease-out;
+}
+.copy-btn:active { transform: scale(.95); background: var(--line); }
+
+.map-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-top: 12px;
+}
+.map-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 48px;
+  padding: 0 10px;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  background: var(--surface-2);
+  color: var(--text);
+  font-size: 14.5px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform .1s ease-out;
+}
+.map-btn:active { transform: scale(.97); }
+.map-btn svg { width: 18px; height: 18px; color: var(--orange-text); flex: 0 0 18px; }
+.copy-all {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  width: 100%;
+  min-height: 48px;
+  margin-top: 8px;
+  padding: 0 12px;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--text);
+  font-size: 14.5px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform .1s ease-out, background-color .12s ease-out;
+}
+.copy-all svg { width: 18px; height: 18px; color: var(--muted); flex: 0 0 18px; }
+.copy-all:active { transform: scale(.97); background: var(--surface-2); }
+@media (hover: hover) {
+  .copy-all:hover, .map-btn:hover { background: var(--line); }
+}
+
+/* ---------- Portfolio ---------- */
+.portfolio { min-width: 0; }
+.sec-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 6px 2px 12px;
+}
+.sec-head h2 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: .01em;
+  line-height: 1.3;
+}
+.sec-head .count {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--muted);
+  letter-spacing: .02em;
+  white-space: nowrap;
+}
+@media (min-width: 920px) {
+  .sec-head { margin-top: 2px; }
+}
+.pf-grid { columns: 2; column-gap: 10px; }
+@media (min-width: 600px) { .pf-grid { columns: 3; column-gap: 14px; } }
+.pf {
+  display: block;
+  width: 100%;
+  margin: 0 0 16px;
+  padding: 0;
+  border: 0;
+  background: none;
+  text-align: left;
+  cursor: pointer;
+  break-inside: avoid;
+  -webkit-column-break-inside: avoid;
+  page-break-inside: avoid;
+}
+.pf-img {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  border-radius: 16px;
+  background: var(--surface-2);
+  box-shadow: 0 16px 26px -20px rgba(18, 20, 23, .5);
+  border: 1px solid var(--line);
+}
+.pf-img img {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: transform .4s ease-out;
+}
+.pf:active .pf-img img { transform: scale(1.03); }
+@media (hover: hover) {
+  .pf:hover .pf-img img { transform: scale(1.04); }
+}
+.pf-zoom {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #FFFFFF;
+  background: rgba(18, 20, 23, .6);
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+}
+.pf-zoom svg { width: 14px; height: 14px; }
+.pf-meta { display: block; padding: 9px 3px 0; }
+.pf-idx {
+  display: block;
+  font-size: 11.5px;
+  font-weight: 800;
+  letter-spacing: .1em;
+  color: var(--orange-text);
+  line-height: 1.3;
+}
+.pf-name {
+  display: block;
+  margin-top: 2px;
+  font-size: 15.5px;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--text);
+}
+.pf-sub {
+  display: block;
+  margin-top: 2px;
+  font-size: 12.5px;
+  font-weight: 500;
+  line-height: 1.45;
+  color: var(--muted);
+}
+
+/* ---------- Services ---------- */
+.svc-list {
+  list-style: none;
+  margin: 12px 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+.svc-list li {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 44px;
+  padding: 9px 11px 9px 10px;
+  border-radius: 13px;
+  background: var(--surface-2);
+  font-size: 13.5px;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--text);
+  white-space: nowrap;
+}
+.svc-list li::before {
+  content: "";
+  flex: 0 0 6px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--orange);
+  box-shadow: 0 0 0 3px rgba(232, 111, 37, .15);
+}
+@media (max-width: 344px) {
+  .svc-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .svc-list li { white-space: normal; font-size: 13px; }
+}
+
+/* ---------- Print card toggle ---------- */
+.pc {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+.pc summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 68px;
+  padding: 13px 18px;
+  list-style: none;
+  cursor: pointer;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+.pc summary::-webkit-details-marker { display: none; }
+.pc summary strong { display: block; font-size: 15.5px; font-weight: 700; line-height: 1.35; }
+.pc summary small { display: block; margin-top: 2px; font-size: 12.5px; font-weight: 500; color: var(--muted); line-height: 1.4; }
+.pc .chev { flex: 0 0 20px; width: 20px; height: 20px; color: var(--muted); transition: transform .2s ease-out; }
+.pc[open] .chev { transform: rotate(180deg); }
+.pc-body {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 14px;
+  padding: 2px 14px 16px;
+}
+@media (min-width: 600px) and (max-width: 919px), (min-width: 1040px) {
+  .pc-body { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+.pc figure { margin: 0; }
+.pc figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+}
+.pc figcaption { margin-top: 6px; font-size: 12.5px; font-weight: 500; color: var(--muted); }
+
+/* ---------- Footer ---------- */
+.foot {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 12px 0 4px;
+  color: var(--muted);
+  font-size: 12.5px;
+  line-height: 1.75;
+}
+.foot p { margin: 0; }
+.foot .foot-sub { font-size: 12px; opacity: .9; }
+
+/* ---------- Lightbox ---------- */
+.lb {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: calc(10px + env(safe-area-inset-top)) 12px calc(12px + env(safe-area-inset-bottom));
+  background: rgba(9, 10, 12, .95);
+  color: #FFFFFF;
+  touch-action: none;
+}
+.lb.open { display: flex; animation: lbIn .18s ease-out; }
+@keyframes lbIn { from { opacity: 0; } to { opacity: 1; } }
+.lb-inner {
+  width: 100%;
+  max-width: 960px;
+  height: 100%;
+  max-height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-height: 0;
+}
+.lb-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex: 0 0 auto; }
+.lb-count {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: .1em;
+  color: #FF9A57;
+}
+.lb-close {
+  width: 48px;
+  height: 48px;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, .1);
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform .1s ease-out;
+}
+.lb-close:active { transform: scale(.94); }
+.lb-stage {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+.lb-stage img {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  border-radius: 14px;
+  object-fit: contain;
+  box-shadow: 0 30px 60px rgba(0, 0, 0, .55);
+}
+.lb-cap {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 2px 2px 0;
+}
+.lb-cap strong { display: block; font-size: 17px; font-weight: 800; letter-spacing: .01em; line-height: 1.35; }
+.lb-cap p { margin: 4px 0 0; font-size: 13.5px; font-weight: 500; color: rgba(255, 255, 255, .72); line-height: 1.45; }
+.lb-nav { display: flex; gap: 8px; flex: 0 0 auto; }
+.lb-nav button {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, .2);
+  background: rgba(255, 255, 255, .08);
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform .1s ease-out;
+}
+.lb-nav button:active { transform: scale(.94); }
+.lb-close:focus-visible, .lb-nav button:focus-visible { outline-color: #FF9A57; }
+
+/* ---------- Copy fallback sheet ---------- */
+.sheet {
+  position: fixed;
+  inset: 0;
+  z-index: 120;
+  display: none;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 12px;
+  background: rgba(9, 10, 12, .62);
+}
+.sheet.open { display: flex; }
+@media (min-width: 640px) { .sheet { align-items: center; } }
+.sheet-panel {
+  width: 100%;
+  max-width: 520px;
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  padding: 20px 18px calc(16px + env(safe-area-inset-bottom));
+  box-shadow: 0 -10px 40px rgba(0, 0, 0, .35);
+}
+.sheet-panel h2 { margin: 0; font-size: 17px; font-weight: 800; }
+.sheet-panel p { margin: 6px 0 12px; font-size: 13.5px; font-weight: 500; color: var(--muted); line-height: 1.5; }
+.sheet-panel textarea {
+  width: 100%;
+  min-height: 188px;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: var(--surface-2);
+  color: var(--text);
+  font: inherit;
+  font-size: 14px;
+  line-height: 1.65;
+  resize: none;
+  -webkit-user-select: text;
+  user-select: text;
+}
+.sheet-panel .sheet-close {
+  width: 100%;
+  min-height: 48px;
+  margin-top: 10px;
+  border: 0;
+  border-radius: 14px;
+  background: var(--ink);
+  color: #FFFFFF;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+}
+@media (prefers-color-scheme: dark) { .sheet-panel .sheet-close { background: #F3F4F6; color: #121417; } }
+
+/* ---------- Toast ---------- */
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: calc(18px + env(safe-area-inset-bottom));
+  z-index: 200;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  max-width: calc(100vw - 24px);
+  padding: 8px 10px 8px 16px;
+  border-radius: 16px;
+  background: #121417;
+  color: #FFFFFF;
+  border: 1px solid rgba(255, 255, 255, .14);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, .45);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.4;
+  opacity: 0;
+  transform: translate(-50%, 14px);
+  pointer-events: none;
+  transition: opacity .18s ease-out, transform .18s ease-out;
+}
+.toast.show { opacity: 1; transform: translate(-50%, 0); pointer-events: auto; }
+.toast:not(.has-act) { padding-right: 16px; }
+.toast button {
+  flex: 0 0 auto;
+  min-height: 44px;
+  padding: 0 12px;
+  border: 0;
+  border-radius: 12px;
+  background: rgba(232, 111, 37, .22);
+  color: #FFB27D;
+  font-size: 13px;
+  font-weight: 800;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.toast button[hidden] { display: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .001ms !important; transition-duration: .001ms !important; }
+}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="col col--left">
+    <!-- 1. HERO SIGN PANEL -->
+    <header class="hero">
+      <div class="hero-top">
+        <div class="logo-plate">
+          <img src="images/logo.png" alt="JAWOOAD 자우애드 로고" width="720" height="217">
+        </div>
+        <div class="hero-biz">
+          <span>사업자등록번호</span>
+          <strong>606-05-96430</strong>
+        </div>
+      </div>
+
+      <div class="hero-id">
+        <p class="role">대표</p>
+        <h1>최용철</h1>
+      </div>
+      <p class="hero-company">
+        <span class="ko">자우애드</span>
+        <span class="sep" aria-hidden="true">·</span>
+        <span class="en">JAWOOAD</span>
+      </p>
+
+      <div class="hero-rule" aria-hidden="true"></div>
+
+      <p class="hero-tagline">옥외·실내 종합 광고물 기획·디자인·제작·시공</p>
+      <p class="hero-sub">간판 · 채널 · 현수막 · 실내외 사인물</p>
+    </header>
+
+    <!-- 2. ONE-TAP ACTIONS -->
+    <nav class="actions" aria-label="빠른 연락">
+      <a class="act act--primary" href="tel:01045567718">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        <span class="act-txt"><strong>전화하기</strong><span>010-4556-7718</span></span>
+      </a>
+      <a class="act act--ink" id="smsLink" href="sms:01045567718">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+        <span class="act-txt"><strong>문자 보내기</strong><span>문자로 문의하기</span></span>
+      </a>
+      <a class="act act--ink" id="mailLink" href="mailto:jawoo5786@naver.com">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7.5 8.5 6 8.5-6"/></svg>
+        <span class="act-txt"><strong>이메일</strong><span>견적·도면 메일 문의</span></span>
+      </a>
+      <a class="act act--ink" id="vcfLink" href="jawooad.vcf" type="text/vcard" download="자우애드-최용철.vcf">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7.5 10.5 4.5 4.5 4.5-4.5"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
+        <span class="act-txt"><strong>연락처 저장</strong><span>.vcf 연락처 파일</span></span>
+      </a>
+    </nav>
+
+    <!-- 3. CONTACT DETAILS & LOCATION -->
+    <section class="panel contact" aria-labelledby="contact-title">
+      <h2 id="contact-title"><span class="head-dot" aria-hidden="true"></span>연락처 · 오시는 길</h2>
+      <ul class="rows">
+        <li class="row">
+          <span class="k" aria-hidden="true">M.</span>
+          <div class="row-main">
+            <span class="lbl">휴대폰 · 대표 직통</span>
+            <a class="val" href="tel:01045567718">010-4556-7718</a>
+          </div>
+          <button class="copy-btn" type="button" data-copy="010-4556-7718" aria-label="휴대폰 번호 복사">복사</button>
+        </li>
+        <li class="row">
+          <span class="k" aria-hidden="true">T.</span>
+          <div class="row-main">
+            <span class="lbl">사무실</span>
+            <a class="val" href="tel:0515297714">051-529-7714</a>
+          </div>
+          <button class="copy-btn" type="button" data-copy="051-529-7714" aria-label="사무실 전화번호 복사">복사</button>
+        </li>
+        <li class="row">
+          <span class="k" aria-hidden="true">E.</span>
+          <div class="row-main">
+            <span class="lbl">이메일</span>
+            <a class="val" href="mailto:jawoo5786@naver.com">jawoo5786@naver.com</a>
+          </div>
+          <button class="copy-btn" type="button" data-copy="jawoo5786@naver.com" aria-label="이메일 주소 복사">복사</button>
+        </li>
+        <li class="row">
+          <span class="k" aria-hidden="true">F.</span>
+          <div class="row-main">
+            <span class="lbl">팩스</span>
+            <span class="val">051-529-7746</span>
+          </div>
+          <button class="copy-btn" type="button" data-copy="051-529-7746" aria-label="팩스 번호 복사">복사</button>
+        </li>
+        <li class="row">
+          <span class="k" aria-hidden="true">A.</span>
+          <div class="row-main">
+            <span class="lbl">주소 · 자우애드</span>
+            <span class="val val--addr">부산광역시 연제구 고분로254번길 57-8 1층 (연산동)</span>
+          </div>
+          <button class="copy-btn" type="button" data-copy="부산광역시 연제구 고분로254번길 57-8 1층 (연산동)" aria-label="주소 복사">복사</button>
+        </li>
+        <li class="row">
+          <span class="k" aria-hidden="true">B.</span>
+          <div class="row-main">
+            <span class="lbl">사업자등록번호</span>
+            <span class="val">606-05-96430</span>
+          </div>
+          <button class="copy-btn" type="button" data-copy="606-05-96430" aria-label="사업자등록번호 복사">복사</button>
+        </li>
+      </ul>
+
+      <div class="map-row">
+        <a class="map-btn" href="https://map.naver.com/p/search/부산광역시%20연제구%20고분로254번길%2057-8" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          네이버지도
+        </a>
+        <a class="map-btn" href="https://map.kakao.com/?q=부산광역시%20연제구%20고분로254번길%2057-8" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          카카오맵
+        </a>
+      </div>
+
+      <button class="copy-all" id="copyAll" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+        연락처 정보 복사하기
+      </button>
+    </section>
+  </div>
+
+  <div class="col col--right">
+    <!-- 4. PORTFOLIO -->
+    <section class="portfolio" aria-labelledby="pf-title">
+      <div class="sec-head">
+        <h2 id="pf-title">주요 시공 사례</h2>
+        <span class="count">대표작 6선 · 눌러서 크게 보기</span>
+      </div>
+      <div class="pf-grid">
+
+        <button class="pf" type="button" data-src="images/hq-night.jpg" data-title="자우애드 본사" data-sub="부산 연산동 · 외벽 고무스카시·LED 라인" data-alt="자우애드 본사 건물 외벽 야간 LED 간판">
+          <span class="pf-img">
+            <img src="images/hq-night.jpg" alt="자우애드 본사 건물 외벽 야간 LED 간판" width="750" height="1000" decoding="async">
+            <span class="pf-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-3.8-3.8M8.5 11h5M11 8.5v5"/></svg></span>
+          </span>
+          <span class="pf-meta">
+            <span class="pf-idx">01</span>
+            <span class="pf-name">자우애드 본사</span>
+            <span class="pf-sub">연산동 · 외벽 고무스카시·LED 라인</span>
+          </span>
+        </button>
+
+        <button class="pf" type="button" data-src="images/nuxia-01.jpg" data-title="뉴시안 NUXIA" data-sub="부산 서면 · 전면 LED 채널·로비 사인" data-alt="뉴시안 NUXIA 로비 간판 사인">
+          <span class="pf-img">
+            <img src="images/nuxia-01.jpg" alt="뉴시안 NUXIA 로비 간판 사인" width="1000" height="562" loading="lazy" decoding="async">
+            <span class="pf-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-3.8-3.8M8.5 11h5M11 8.5v5"/></svg></span>
+          </span>
+          <span class="pf-meta">
+            <span class="pf-idx">02</span>
+            <span class="pf-name">뉴시안 NUXIA</span>
+            <span class="pf-sub">부산 서면 · 전면 LED 채널·로비 사인</span>
+          </span>
+        </button>
+
+        <button class="pf" type="button" data-src="images/pf-fashion-06.jpg" data-title="올포유 기장퀸비점" data-sub="대형 매장 전면 간판 · 어닝" data-alt="올포유 기장퀸비점 대형 매장 전면 간판">
+          <span class="pf-img">
+            <img src="images/pf-fashion-06.jpg" alt="올포유 기장퀸비점 대형 매장 전면 간판" width="1000" height="750" loading="lazy" decoding="async">
+            <span class="pf-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-3.8-3.8M8.5 11h5M11 8.5v5"/></svg></span>
+          </span>
+          <span class="pf-meta">
+            <span class="pf-idx">03</span>
+            <span class="pf-name">올포유 기장퀸비점</span>
+            <span class="pf-sub">대형 매장 전면 간판 · 어닝</span>
+          </span>
+        </button>
+
+        <button class="pf" type="button" data-src="images/pf-zaksim-01.jpg" data-title="작심스터디카페 경남밀양점" data-sub="야간 LED 라인 조명" data-alt="작심스터디카페 경남밀양점 야간 LED 라인 간판">
+          <span class="pf-img">
+            <img src="images/pf-zaksim-01.jpg" alt="작심스터디카페 경남밀양점 야간 LED 라인 간판" width="1000" height="750" loading="lazy" decoding="async">
+            <span class="pf-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-3.8-3.8M8.5 11h5M11 8.5v5"/></svg></span>
+          </span>
+          <span class="pf-meta">
+            <span class="pf-idx">04</span>
+            <span class="pf-name">작심스터디카페 경남밀양점</span>
+            <span class="pf-sub">야간 LED 라인 조명</span>
+          </span>
+        </button>
+
+        <button class="pf" type="button" data-src="images/pf-franchise-05.jpg" data-title="캐칭덕 PRIZE SHOP" data-sub="건물 전체 외벽 사인" data-alt="캐칭덕 PRIZE SHOP 건물 전체 외벽 사인">
+          <span class="pf-img">
+            <img src="images/pf-franchise-05.jpg" alt="캐칭덕 PRIZE SHOP 건물 전체 외벽 사인" width="1000" height="693" loading="lazy" decoding="async">
+            <span class="pf-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-3.8-3.8M8.5 11h5M11 8.5v5"/></svg></span>
+          </span>
+          <span class="pf-meta">
+            <span class="pf-idx">05</span>
+            <span class="pf-name">캐칭덕 PRIZE SHOP</span>
+            <span class="pf-sub">건물 전체 외벽 사인</span>
+          </span>
+        </button>
+
+        <button class="pf" type="button" data-src="images/geumgok-01.jpg" data-title="금곡초등학교 지혜샘 도서관" data-sub="교육기관 사인 · SIGN PLAN" data-alt="금곡초등학교 지혜샘 도서관 사인 설계 도면">
+          <span class="pf-img">
+            <img src="images/geumgok-01.jpg" alt="금곡초등학교 지혜샘 도서관 사인 설계 도면" width="1000" height="707" loading="lazy" decoding="async">
+            <span class="pf-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-3.8-3.8M8.5 11h5M11 8.5v5"/></svg></span>
+          </span>
+          <span class="pf-meta">
+            <span class="pf-idx">06</span>
+            <span class="pf-name">금곡초등학교 지혜샘 도서관</span>
+            <span class="pf-sub">교육기관 사인 · SIGN PLAN</span>
+          </span>
+        </button>
+
+      </div>
+    </section>
+
+    <!-- 5. SERVICES -->
+    <section class="panel services" aria-labelledby="svc-title">
+      <h2 id="svc-title"><span class="head-dot" aria-hidden="true"></span>시공 분야</h2>
+      <ul class="svc-list">
+        <li>LED 채널간판</li>
+        <li>프랜차이즈 전국 시공</li>
+        <li>실내외 사인물</li>
+        <li>유리창 썬팅·스카시</li>
+        <li>학교·공공기관 사인</li>
+        <li>대형 현수막·어닝</li>
+      </ul>
+    </section>
+
+    <!-- 6. PRINT CARD PREVIEW -->
+    <section class="printcard" aria-label="인쇄 명함">
+      <details class="pc">
+        <summary>
+          <span>
+            <strong>실물 명함 보기</strong>
+            <small>인쇄용 명함 앞·뒷면 · 90 × 50 mm</small>
+          </span>
+          <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </summary>
+        <div class="pc-body">
+          <figure>
+            <img src="images/card-front.jpg" alt="자우애드 명함 앞면 — 화이트 매트, JAWOOAD 로고와 태그라인" width="1000" height="556" loading="lazy" decoding="async">
+            <figcaption>앞면 — 화이트 매트</figcaption>
+          </figure>
+          <figure>
+            <img src="images/card-back.jpg" alt="자우애드 명함 뒷면 — 딥 차콜 매트, 최용철 대표 연락처" width="1000" height="555" loading="lazy" decoding="async">
+            <figcaption>뒷면 — 딥 차콜 매트 · 오렌지 엣지</figcaption>
+          </figure>
+        </div>
+      </details>
+    </section>
+  </div>
+
+  <footer class="foot">
+    <p>© JAWOOAD 자우애드 · 부산 연제구 연산동</p>
+    <p class="foot-sub">대표 최용철 · 사업자등록번호 606-05-96430</p>
+  </footer>
+</div>
+
+<!-- Lightbox for portfolio photos -->
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-labelledby="lbTitle">
+  <div class="lb-inner">
+    <div class="lb-top">
+      <span class="lb-count" id="lbCount">01 / 06</span>
+      <button class="lb-close" id="lbClose" type="button" aria-label="닫기">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <div class="lb-stage">
+      <img id="lbImg" src="images/hq-night.jpg" alt="">
+    </div>
+    <div class="lb-cap">
+      <div>
+        <strong id="lbTitle">자우애드 본사</strong>
+        <p id="lbSub"></p>
+      </div>
+      <div class="lb-nav">
+        <button id="lbPrev" type="button" aria-label="이전 사진">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
+        </button>
+        <button id="lbNext" type="button" aria-label="다음 사진">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Copy fallback sheet (shown when clipboard is unavailable) -->
+<div class="sheet" id="copySheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+  <div class="sheet-panel">
+    <h2 id="sheetTitle">연락처 정보</h2>
+    <p>아래 내용을 길게 눌러 전체 선택한 뒤 복사해 주세요.</p>
+    <textarea id="copyArea" readonly rows="8" aria-label="복사할 연락처 정보"></textarea>
+    <button class="sheet-close" id="copySheetClose" type="button">닫기</button>
+  </div>
+</div>
+
+<!-- Toast -->
+<div class="toast" id="toast" role="status" aria-live="polite">
+  <span id="toastMsg"></span>
+  <button id="toastAct" type="button" hidden></button>
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  /* ---------- Contact data (verified against the print card) ---------- */
+  var VCARD = [
+    'BEGIN:VCARD',
+    'VERSION:3.0',
+    'N;CHARSET=UTF-8:최;용철;;;',
+    'FN;CHARSET=UTF-8:최용철 (자우애드)',
+    'ORG;CHARSET=UTF-8:자우애드',
+    'TITLE;CHARSET=UTF-8:대표',
+    'TEL;TYPE=CELL:010-4556-7718',
+    'TEL;TYPE=WORK:051-529-7714',
+    'TEL;TYPE=FAX:051-529-7746',
+    'EMAIL;TYPE=INTERNET:jawoo5786@naver.com',
+    'ADR;TYPE=WORK;CHARSET=UTF-8:;;고분로254번길 57-8 1층;연제구;부산광역시;;KR',
+    'NOTE;CHARSET=UTF-8:옥외·실내 종합 광고물 기획·디자인·제작·시공 · 사업자등록번호 606-05-96430',
+    'END:VCARD'
+  ].join('\r\n') + '\r\n';
+
+  var PLAIN = [
+    '자우애드 · 최용철 대표',
+    '모바일 010-4556-7718',
+    '사무실 051-529-7714',
+    '팩스 051-529-7746',
+    '이메일 jawoo5786@naver.com',
+    '주소 부산광역시 연제구 고분로254번길 57-8 1층 (연산동)',
+    '사업자등록번호 606-05-96430'
+  ].join('\n');
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastMsg = document.getElementById('toastMsg');
+  var toastAct = document.getElementById('toastAct');
+  var toastTimer = null;
+
+  function hideToast() {
+    toastEl.classList.remove('show');
+  }
+  function showToast(msg, actionLabel, actionFn, ms) {
+    if (toastTimer) clearTimeout(toastTimer);
+    toastMsg.textContent = msg;
+    if (actionLabel && actionFn) {
+      toastAct.hidden = false;
+      toastAct.textContent = actionLabel;
+      toastAct.onclick = function () {
+        hideToast();
+        actionFn();
+      };
+      toastEl.classList.add('has-act');
+    } else {
+      toastAct.hidden = true;
+      toastAct.onclick = null;
+      toastEl.classList.remove('has-act');
+    }
+    toastEl.classList.add('show');
+    toastTimer = setTimeout(hideToast, ms || 3200);
+  }
+
+  /* ---------- Clipboard ---------- */
+  function legacyCopy(text) {
+    var ok = false;
+    var prev = document.activeElement;
+    try {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.setAttribute('aria-hidden', 'true');
+      ta.style.cssText = 'position:fixed;top:0;left:0;width:1px;height:1px;opacity:0;';
+      document.body.appendChild(ta);
+      ta.focus();
+      ta.select();
+      ta.setSelectionRange(0, text.length);
+      ok = document.execCommand('copy');
+      document.body.removeChild(ta);
+    } catch (e) {
+      ok = false;
+    }
+    if (prev && typeof prev.focus === 'function') {
+      try { prev.focus(); } catch (e) {}
+    }
+    return ok;
+  }
+  function copyText(text) {
+    return new Promise(function (resolve) {
+      // execCommand first: it works inside the Pickle app screen where navigator.clipboard is absent.
+      if (legacyCopy(text)) {
+        resolve(true);
+        return;
+      }
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(function () {
+          resolve(true);
+        }, function () {
+          resolve(false);
+        });
+      } else {
+        resolve(false);
+      }
+    });
+  }
+
+  /* ---------- Copy fallback sheet ---------- */
+  var sheet = document.getElementById('copySheet');
+  var copyArea = document.getElementById('copyArea');
+
+  function openSheet(text) {
+    copyArea.value = text;
+    sheet.classList.add('open');
+    setTimeout(function () {
+      try {
+        copyArea.focus();
+        copyArea.select();
+        copyArea.setSelectionRange(0, text.length);
+      } catch (e) {}
+    }, 40);
+  }
+  function closeSheet() {
+    sheet.classList.remove('open');
+  }
+  document.getElementById('copySheetClose').addEventListener('click', closeSheet);
+  sheet.addEventListener('click', function (e) {
+    if (e.target === sheet) closeSheet();
+  });
+
+  function copyOrSheet(text, okMsg) {
+    copyText(text).then(function (ok) {
+      if (ok) {
+        showToast(okMsg);
+      } else {
+        openSheet(text);
+      }
+    });
+  }
+
+  /* per-row copy buttons */
+  Array.prototype.forEach.call(document.querySelectorAll('[data-copy]'), function (btn) {
+    btn.addEventListener('click', function () {
+      var v = btn.getAttribute('data-copy');
+      copyOrSheet(v, '복사했어요 · ' + v);
+    });
+  });
+
+  /* copy-all contact text */
+  function doCopyAll() {
+    copyOrSheet(PLAIN, '연락처 정보를 복사했어요');
+  }
+  document.getElementById('copyAll').addEventListener('click', doCopyAll);
+
+  /* ---------- vCard download ---------- */
+  /* The static file jawooad.vcf is linked directly: it works in every mobile browser
+     (a blob URL is unreliable in some in-app browsers). The inline VCARD below is kept as a fallback. */
+  var vcfLink = document.getElementById('vcfLink');
+  if (!vcfLink.getAttribute('href') || vcfLink.getAttribute('href') === '#') {
+    try {
+      var vcfBlob = new Blob([VCARD], { type: 'text/vcard;charset=utf-8' });
+      vcfLink.href = URL.createObjectURL(vcfBlob);
+    } catch (e) {
+      vcfLink.removeAttribute('href');
+    }
+  }
+  vcfLink.addEventListener('click', function () {
+    showToast('연락처 파일(.vcf)을 저장해요', '안 되면 복사', doCopyAll, 7000);
+  });
+
+  /* sms: / mailto: open in phone browsers (the view-only link). Inside the Pickle app screen those
+     two schemes do not open, so the same tap also puts the number / address on the clipboard. */
+  var smsLink = document.getElementById('smsLink');
+  var mailLink = document.getElementById('mailLink');
+  smsLink.addEventListener('click', function () {
+    copyText('010-4556-7718').then(function (ok) {
+      if (ok) showToast('번호 복사됨 · 문자 앱이 안 열리면 붙여넣어 주세요', null, null, 4000);
+      else openSheet('010-4556-7718');
+    });
+  });
+  mailLink.addEventListener('click', function () {
+    copyText('jawoo5786@naver.com').then(function (ok) {
+      if (ok) showToast('주소 복사됨 · 메일 앱이 안 열리면 붙여넣어 주세요', null, null, 4000);
+      else openSheet('jawoo5786@naver.com');
+    });
+  });
+
+  /* ---------- Portfolio lightbox ---------- */
+  var tiles = Array.prototype.slice.call(document.querySelectorAll('.pf'));
+  var lb = document.getElementById('lb');
+  var lbImg = document.getElementById('lbImg');
+  var lbTitle = document.getElementById('lbTitle');
+  var lbSub = document.getElementById('lbSub');
+  var lbCount = document.getElementById('lbCount');
+  var lbClose = document.getElementById('lbClose');
+  var cur = 0;
+  var lastFocus = null;
+
+  function pad(n) {
+    return (n < 10 ? '0' : '') + n;
+  }
+  function showAt(i) {
+    cur = (i + tiles.length) % tiles.length;
+    var t = tiles[cur];
+    lbImg.src = t.getAttribute('data-src');
+    lbImg.alt = t.getAttribute('data-alt') || '';
+    lbTitle.textContent = t.getAttribute('data-title');
+    lbSub.textContent = t.getAttribute('data-sub');
+    lbCount.textContent = pad(cur + 1) + ' / ' + pad(tiles.length);
+  }
+  function openLb(i) {
+    lastFocus = document.activeElement;
+    showAt(i);
+    lb.classList.add('open');
+    document.body.classList.add('lb-open');
+    lbClose.focus();
+  }
+  function closeLb() {
+    lb.classList.remove('open');
+    document.body.classList.remove('lb-open');
+    if (lastFocus && typeof lastFocus.focus === 'function') lastFocus.focus();
+  }
+  tiles.forEach(function (t, i) {
+    t.addEventListener('click', function () {
+      openLb(i);
+    });
+  });
+  lbClose.addEventListener('click', closeLb);
+  document.getElementById('lbPrev').addEventListener('click', function () {
+    showAt(cur - 1);
+  });
+  document.getElementById('lbNext').addEventListener('click', function () {
+    showAt(cur + 1);
+  });
+  lb.addEventListener('click', function (e) {
+    var t = e.target;
+    if (t === lb || (t && t.classList && t.classList.contains('lb-stage'))) closeLb();
+  });
+
+  /* swipe left/right on the photo */
+  var touchX = null;
+  var touchY = null;
+  lb.addEventListener('touchstart', function (e) {
+    if (e.touches.length !== 1) return;
+    touchX = e.touches[0].clientX;
+    touchY = e.touches[0].clientY;
+  }, { passive: true });
+  lb.addEventListener('touchend', function (e) {
+    if (touchX === null) return;
+    var dx = e.changedTouches[0].clientX - touchX;
+    var dy = e.changedTouches[0].clientY - touchY;
+    touchX = null;
+    touchY = null;
+    if (Math.abs(dx) > 44 && Math.abs(dx) > Math.abs(dy)) {
+      showAt(dx < 0 ? cur + 1 : cur - 1);
+    }
+  }, { passive: true });
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') {
+      if (lb.classList.contains('open')) closeLb();
+      else if (sheet.classList.contains('open')) closeSheet();
+      return;
+    }
+    if (!lb.classList.contains('open')) return;
+    if (e.key === 'ArrowRight') showAt(cur + 1);
+    else if (e.key === 'ArrowLeft') showAt(cur - 1);
+  });
+})();
+</script>
+</body>
+</html>
